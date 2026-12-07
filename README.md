@@ -42,6 +42,7 @@ npm run report      # open the HTML report
 | AE_UI_008 | UI | Search a non-existing product shows no results |
 | AE_API_001 to 004 | API | Products list, unsupported method, search, missing parameter |
 | AE_API_005 to 008 | API | Create account, verify login (valid and invalid), delete account |
+![Test report](C:\Users\user\Documents\automationexercise-automation\screenshots)
 
 ## Note
 The website returns HTTP 200 for most API calls and puts the real result in the JSON field `responseCode`, so the tests check that field.
